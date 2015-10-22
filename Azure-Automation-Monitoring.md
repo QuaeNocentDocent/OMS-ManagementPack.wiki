@@ -1,4 +1,4 @@
-# Azure Automation Monitoring - preview # 
+#Azure Automation Monitoring - preview# 
 
 The MP is now at its bare minimum and implements:
 1. Account connectivity check. It basically checks if the management interfaces are available. Enabled by default.
