@@ -1,4 +1,4 @@
-#Azure Automation Monitoring - preview# 
+#Azure Automation Monitoring - preview 
 
 The MP is now at its bare minimum and implements:
 1. Account connectivity check. It basically checks if the management interfaces are available. Enabled by default.
@@ -12,4 +12,5 @@ What's planned for the first GA version:
 2. More comprehensive documentation here and on [QND](http://nocentdocent.wordpress.com)
 3. Monitors knowledge base articles
 4. Hybrid workers modules version monitoring
+
 
