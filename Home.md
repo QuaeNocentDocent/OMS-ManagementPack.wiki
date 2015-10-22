@@ -8,6 +8,7 @@ More info and comments on http://nocentdocent.wordpress.com
 ## Modules
 
 **Operational Insights monitoring** - See [Monitoring #MSOMS the other way around (#SCOM)](https://nocentdocent.wordpress.com/2015/07/03/monitoring-msoms-the-other-way-around-scom/) for more information.
+
 **Azure Automation monitoring** - see [Preview documentation](https://github.com/QuaeNocentDocent/OMS-ManagementPack/wiki/Azure-Automation-Monitoring)
 
 
