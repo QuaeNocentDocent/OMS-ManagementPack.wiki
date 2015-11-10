@@ -1,4 +1,4 @@
-# Azure Automation Monitoring - preview 
+# Azure Automation Monitoring - preview ...
 
 The MP is now at its bare minimum and implements:
 
