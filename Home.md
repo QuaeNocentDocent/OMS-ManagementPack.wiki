@@ -39,19 +39,21 @@ This discovery is very light weighted and runs frequently (every hour) to keep t
 
 Thirdly you need to associate the proper access credentials to the tenants. The credentials need at least user access to the OMS workspaces to be monitored. The credentials must be of type “Basic Authentication”
 
-clip_image004
+[[assets/config2.png]]
 
 Remember to distribute the credentials to the pool
 
-clip_image006
+[[assets/config3.png]]
 
 Finally you need to associate the credentials to the runas profile created by the MP “QND – OMS Azure AD connection” and in turn to the proper tenant (if you have more than one tenant). To make the association simple, every time the MP discovers a tenant it also creates a group you can use as the target of your runas account. The group will be named after the DisplayName property in the AADTenants.xml file.
 
-clip_image008
+[[assets/config4.png]]
+
 
 That’s it, after all the discoveries had had a chance to run you’ll get your console properly populated
 
-clip_image010
+[[assets/config5.png]]
+
 
 
 
